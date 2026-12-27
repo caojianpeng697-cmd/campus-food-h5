@@ -1,3 +1,4 @@
+import os
 import sys,tempfile
 sys.path.insert(0,'tests')
 from accounts import service,Client
@@ -11,7 +12,7 @@ with tempfile.TemporaryDirectory() as tmp, service(Path(tmp)) as base, sync_play
   data=dict(type='create',role='merchant',account=u,campus='西校区',username=u,newEntity=True,password='testDemo456')
   if u=='merchantshared':data['additionalStores']=[dict(name='示例档口乙',campus='东校区')]
   admin.call('accounts',data)
- b=w.chromium.launch(channel='msedge')
+ b=w.chromium.launch(channel=os.getenv("PW_BROWSER_CHANNEL", "msedge"))
  p=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
  p.set_default_timeout(4500)
  p.on('pageerror',lambda e:print(e))

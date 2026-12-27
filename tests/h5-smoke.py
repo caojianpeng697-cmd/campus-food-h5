@@ -1,4 +1,4 @@
-"""四端 H5 联动回归。需 Node.js、Python playwright 包及 Microsoft Edge。
+"""四端 H5 联动回归。需 Node.js、Python Playwright 及 Microsoft Edge（可设 PW_BROWSER_CHANNEL=chromium）。
 运行 python tests/h5-smoke.py。使用临时库，禁用局域网监听，不操作真实订单。
 """
 import os
@@ -301,8 +301,8 @@ def run(base, credentials, browser):
 
 if __name__ == "__main__":
     with isolated_service() as (url, credentials), sync_playwright() as pw:
-        edge = pw.chromium.launch(channel="msedge")
+        browser = pw.chromium.launch(channel=os.getenv("PW_BROWSER_CHANNEL", "msedge"))
         try:
-            run(url, credentials, edge)
+            run(url, credentials, browser)
         finally:
-            edge.close()
+            browser.close()

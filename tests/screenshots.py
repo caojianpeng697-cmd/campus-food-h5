@@ -1,4 +1,5 @@
 """在临时服务中生成虚拟采购订单并截取四端界面。"""
+import os
 import tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -54,7 +55,7 @@ if __name__ == '__main__':
     OUT.mkdir(exist_ok=True,parents=True)
     with tempfile.TemporaryDirectory() as tmp, service(Path(tmp)) as url, sync_playwright() as pw:
         rows = [s.split('\t') for s in Path(tmp,'登录账号.txt').read_text('utf-8-sig').splitlines()[1:]]
-        browser = pw.chromium.launch(channel='msedge')
+        browser = pw.chromium.launch(channel=os.getenv("PW_BROWSER_CHANNEL", "msedge"))
         try:
             capture(url, {r[0]:r for r in rows}, browser)
         finally:
