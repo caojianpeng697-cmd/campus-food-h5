@@ -41,3 +41,7 @@ jobs:
         run: python tests/multi-store.py
       - name: Order, weigh, deliver and reconcile
         run: python tests/h5-smoke.py
+      - name: Test the standalone Pages build
+        run: |
+          node demo/build.cjs
+          python tests/pages.py
