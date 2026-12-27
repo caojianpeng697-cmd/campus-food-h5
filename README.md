@@ -1,5 +1,7 @@
 # 校园食采 · Campus Food H5
 
+[![CI](https://github.com/caojianpeng697-cmd/campus-food-h5/actions/workflows/ci.yml/badge.svg)](https://github.com/caojianpeng697-cmd/campus-food-h5/actions/workflows/ci.yml) · [English](README.en.md) · [在线体验](https://caojianpeng697-cmd.github.io/campus-food-h5/) · [架构与流程图](docs/architecture.md) · [路线图](ROADMAP.md) · [版本记录](CHANGELOG.md)
+
 **一笔食堂采购单，从档口下单到学校对账。** 学校、商户、供货商和配送员共用一个 H5 入口，登录后按账号进入各自的工作台。
 
 [快速安装](docs/installation.md) · [操作手册](docs/usage.md) · [运行测试](CONTRIBUTING.md) · [MIT 许可](LICENSE)
@@ -15,6 +17,8 @@
 | ![商户选购与多家报价](docs/screenshots/merchant.png) | ![供货商按校区接单和备货](docs/screenshots/supplier.png) | ![配送员核对待取货的订单和实配量](docs/screenshots/delivery.png) | ![学校手机端采购概览](docs/screenshots/school.png) |
 
 截图来自本地临时库。演示目录含两个校区、六个档口、三家供货商、六名配送员和十二条虚拟报价。新安装的订单列表为空。
+
+**免登录体验**　用顶部工具栏切换角色。试试选择「配送员」领取东校区的示例订单，送达后切换到「商户」的一餐厅 5 号档口确认签收。在线版使用浏览器内存，刷新即重置。账号管理、图片上传和微信登录仅在本机版提供。
 
 ## 快速启动
 
