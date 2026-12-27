@@ -38,3 +38,4 @@ state.json
 .DS_Store
 .vscode/
 .idea/
+_site/

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'">
+<title>校园食采 · 四端体验</title>
+<link rel="stylesheet" href="demo.css"><link rel="icon" href="icons/sprout.png">
+</head><body>
+<header>
+  <strong>校园食采 <span>互动演示</span></strong>
+  <nav aria-label="切换角色">
+    <button data-role="merchant">商户</button><button data-role="supplier">供货商</button><button data-role="delivery">配送员</button><button data-role="school">学校</button>
+  </nav>
+  <select aria-label="选择演示身份" id="person"></select>
+  <button id="reset">重置</button>
+  <a href="https://github.com/caojianpeng697-cmd/campus-food-h5" target="_blank" rel="noopener">GitHub ↗</a>
+</header>
+<section><span id="hint" aria-live="polite"></span><span>仅用虚拟数据 · 刷新即清空</span></section>
+<iframe title="校园食采操作区" id="app"></iframe>
+<script src="sandbox.js"></script>
+</body></html>
