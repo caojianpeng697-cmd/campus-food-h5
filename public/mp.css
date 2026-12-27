@@ -1,0 +1,68 @@
+.shopMobile{--mp:#008550;min-height:100dvh;padding-bottom:var(--dock);background:#f5f6f7;color:#172c23;font-size:16px;line-height:1.4}
+.mpTop,.mpDock,.mpLocation,.mpQuick,.mpQuick a,.mpHeading,.mpHeading>div,.mpTime,.mpSearch>div,.mpPrice,.mpDetail>div{display:flex;align-items:center}
+.mpTop{height:46px;position:sticky;top:0;background:white;justify-content:space-between;z-index:9;font-size:18px}
+.mpTop b,.mpLocation strong,.mpHeading>div,.mpSeller{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mpTop a,.mpTop button{width:46px;height:46px;display:grid;place-items:center;color:#517365;font-size:13px;flex:none}
+.mpTop a{transform:rotate(180deg)}
+.mpDock{height:var(--dock);padding-bottom:env(safe-area-inset-bottom);position:fixed;bottom:0;left:0;right:0;z-index:10;background:#fff;border-top:1px solid #e6eae8}
+.mpDock a{flex:1;display:grid;place-items:center;gap:3px;position:relative;color:#56645e;font-size:12px}
+.mpDock a[aria-current]{color:var(--mp)}
+.mpDock b{position:absolute;left:calc(50% + 6px);top:-5px;background:#e84828;color:white;min-width:17px;border-radius:12px;font-size:11px;text-align:center;padding:1px 4px}
+.mpDock b:empty{display:none}
+.mpLocation{background:white;padding:6px 12px;gap:4px;position:relative}
+.mpLocation span{margin-left:auto;color:var(--mp);font-size:13px;white-space:nowrap}
+.mpLocation select,.mpHeading select{position:absolute;inset:0;height:100%;width:100%;opacity:0}
+.mpSearch{padding:6px 12px 10px;position:sticky;top:46px;background:white;z-index:5}
+.mpSearch>div{border:2px solid var(--mp);height:46px;border-radius:30px;padding:2px 2px 2px 12px}
+.mpSearch #search{border:none;outline:none;box-shadow:none;background:none;padding:0 7px;flex:1;min-width:0;font-size:16px}
+.mpSearch button{background:var(--mp);border-radius:24px;color:white;width:69px}
+.mpTime{background:#eaf6ef;color:#006b42;gap:6px;font-size:14px;margin:9px 12px;padding:8px 9px;border-radius:8px}
+.mpHero{height:clamp(106px,31vw,190px);margin:0 12px;background:#ffe9ac url(/images/harvest.jpg) center/cover;border-radius:14px;padding:5vw 16px 0;color:#13512f;font-size:14px}
+.mpHero b{display:block;font-size:clamp(21px,6.4vw,30px);font-weight:750;margin-bottom:4px}
+.mpQuick{margin:9px 12px 4px;background:white;height:54px;border-radius:12px}
+.mpQuick a{justify-content:center;gap:7px;flex:1;font-weight:600}
+.mpQuick a+a{border-left:1px solid #e0e7e3}
+.mpHeading{height:48px;margin:0 12px;justify-content:space-between;font-size:19px}
+.mpHeading>div{position:relative;max-width:65%;font-size:14px;color:#50665c;gap:5px;min-height:40px}
+.mpBrowse .marketGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0 12px}
+.mpCard{background:white;border-radius:13px;overflow:hidden;display:flex;flex-direction:column}
+.mpPic{position:relative;height:clamp(105px,31vw,215px);background:#ecf2ee;cursor:pointer}
+.mpPic img,.mpDetail>img{width:100%;height:100%;object-fit:cover;display:block}
+.mpPic button{position:absolute;top:7px;left:7px;color:white;background:var(--mp);border-radius:7px;font-size:12px;padding:3px 7px;min-height:0}
+.mpInfo{padding:8px 9px 4px;flex:1;display:flex;flex-direction:column;min-width:0}
+.mpInfo button{text-align:left;min-height:0}
+.mpName{font-weight:650;font-size:17px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.mpSeller{font-size:13px;color:#5a7065;max-width:100%;line-height:24px}
+.mpPrice{justify-content:space-between;margin-top:auto;color:#da481f;font-size:14px}
+.mpPrice b{font-size:20px}
+.mpPrice span{font-size:12px;color:#627268}
+.mpPrice button+button{flex:none;border:5px solid white;background:var(--mp);color:white;width:44px;height:44px;line-height:32px;text-align:center;font:26px/32px Arial;border-radius:50%;margin-right:-5px}
+.mpCategory{height:calc(100dvh - var(--dock) - 46px);display:flex;flex-direction:column}
+.mpSplit{min-height:0;flex:1;display:flex}
+.mpRail,.mpRows{overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+.mpRail{width:88px}
+.mpRail button{width:100%;display:block;min-height:54px;font-size:15px;padding:9px 4px}
+.mpRail button[aria-pressed=true]{background:white;box-shadow:inset 4px 0 var(--mp);color:var(--mp);font-weight:600}
+.mpRows{background:white;flex:1;min-width:0}
+.mpRows .marketGrid{display:block;padding:0 10px}
+.mpRows .mpCard{flex-direction:row;border-radius:0;align-items:center;border-bottom:1px solid #edf0ee;padding:10px 0}
+.mpRows .mpPic{width:34%;height:102px;border-radius:10px;overflow:hidden}
+.mpRows .mpInfo{padding:0 0 0 9px}
+.mpDetail{padding:10px 12px}
+.mpDetail>img{height:35dvh;border-radius:14px}
+.mpDetail>div{justify-content:space-between;padding:12px;background:white;margin:10px 0;border-radius:12px;gap:6px}
+.mpDetail button{text-align:left}
+.mpDetail .favToggle{position:static;font-size:26px;color:#aab8b1}
+.mpDetail .favToggle[aria-pressed=true]{color:#efa20e}
+body:has(.shopMobile) #panel:has(#arrival) .dialogbody{background:#f5f6f7}
+body:has(.shopMobile) #panel:has(#arrival) :is(.itemrow,label){padding:10px;background:white}
+body:has(.shopMobile) #panel:has(#arrival) .dialogfoot button{border-radius:24px;min-width:130px}
+@media(max-width:360px){.mpRail{width:72px}.mpPrice b{font-size:17px}.mpLocation span,.mpTime{font-size:12px}.mpPrice span{font-size:11px}.mpInfo{padding-inline:6px}.mpRows .mpPic{width:30%;height:84px}}
+
+.mpLocation strong{white-space:normal;font-size:15px}
+.shopMobile .mp-cart{padding:0 12px 92px}
+.shopMobile .mc-store{color:#52675c;font-size:14px}
+.shopMobile .mpRail button{font-size:14px;line-height:1.45}
+.shopMobile .mpHeading>div{overflow:hidden}
+.shopMobile .mpCategory .mpHeading{flex:none}
+.mpSearch input[type=search]::-webkit-search-cancel-button{cursor:pointer}

@@ -1,0 +1,22 @@
+school-price-history{display:block}
+school-price-history .tools{align-items:end;margin-bottom:16px}
+school-price-history .tools label{display:grid;gap:5px;flex:1;min-width:135px}
+school-price-history .tools :is(select,input){min-width:0;width:100%}
+school-price-history .ph-head{padding-bottom:16px}
+school-price-history .ph-head button{flex:none}
+school-price-history .ph-head button:disabled{cursor:default}
+school-price-history article{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:8px 16px;align-items:center;padding:17px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+school-price-history article>b{text-align:right}
+school-price-history .ph-note{grid-column:1/-1;color:#557168;font-size:14px;white-space:pre-wrap}
+school-price-history .ph-up{color:#bd4b2b}
+school-price-history .ph-down{color:#087454}
+@media(max-width:940px){
+ school-price-history article{grid-template-columns:1fr 1fr}
+ school-price-history article>div:nth-child(2){text-align:right}
+ school-price-history .ph-price{grid-column:1;white-space:nowrap}
+ school-price-history .tools label{flex:1 1 42%;min-width:0}
+ school-price-history .tools label:first-child{flex-basis:100%}
+ school-price-history .tools input[type=date]{font-size:13px;padding-inline:4px}
+}
+
+school-price-history .box{padding:14px 16px 0}school-price-history .tools.solo{margin-bottom:14px}school-price-history article{margin:0;max-width:100%}school-price-history .ph-price{white-space:normal}

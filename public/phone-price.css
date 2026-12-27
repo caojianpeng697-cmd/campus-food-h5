@@ -1,0 +1,33 @@
+.phoneSupplier :is(.ppGoods,.ppBills){padding:0 12px 14px;font-size:15px;color:#192b24;overflow-wrap:anywhere}
+.phoneSupplier :is(.ppGoods,.ppBills) .tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 -12px 10px;padding:8px 12px 10px;border:0;border-radius:0;background:#fff;max-width:none}
+.phoneSupplier :is(.ppGoods,.ppBills) .tools .search{flex:1 0 100%;gap:4px;border-radius:24px;background:#f3f6f5;border:0;min-height:42px}
+.phoneSupplier :is(.ppGoods,.ppBills) .search input{min-width:0;background:none;font-size:16px;padding-inline:5px}
+.phoneSupplier :is(.ppGoods,.ppBills) .tools select{flex:1;max-width:none;min-width:0;border-radius:10px;border-color:#e3ebe6;font-size:14px;padding-inline:7px}
+.phoneSupplier :is(.ppGoods,.ppBills) .link{font-size:14px;min-height:42px;padding:0 5px;color:#007a50}
+.phoneSupplier .ppGoods .results{font-size:14px;margin:12px 0;gap:4px;flex-wrap:wrap}
+.phoneSupplier .ppGoods .results small{margin:0;font-size:12px}
+.phoneSupplier .ppGoods .vpList{background:none;border:none;padding:0;overflow:visible}
+.phoneSupplier .ppGoods .vpRow{background:white;border:0;border-radius:13px;padding:12px;margin-bottom:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(86px,1fr) auto;gap:10px;contain-intrinsic-size:auto 135px}
+.phoneSupplier .ppGoods .vpDirty{box-shadow:inset 0 0 0 1.5px #008550}
+.phoneSupplier .ppGoods .vpItem{grid-column:1/-1;gap:10px}
+.phoneSupplier .ppGoods .vpItem b{font-size:17px}
+.phoneSupplier .ppGoods .vpItem img{width:60px;height:60px;border-radius:10px}
+.phoneSupplier .ppGoods .vpNow{display:block}
+.phoneSupplier .ppGoods .vpNow strong{font-size:18px;color:#d24820}
+.phoneSupplier .ppGoods .vpEdit input{min-width:0;height:44px;padding-inline:8px;border-radius:10px;background:#f4f7f5;scroll-margin-bottom:calc(var(--dock) + 92px)}
+.phoneSupplier .ppGoods .vpToggle{border:0;border-radius:24px;padding:0 14px;font-size:14px;background:#eaf6ef;color:#007a50}
+.phoneSupplier .ppGoods .vpToggle.link{background:#f3f5f4;color:#50645a}
+.phoneSupplier #content .ppGoods #priceSaveBar{position:sticky;bottom:var(--dock);padding:10px 12px;margin:0 -12px;gap:3px;border-radius:0;border:0;border-top:1px solid #e6ece8;z-index:3}
+.phoneSupplier .ppGoods #priceSaveBar .flex{gap:4px}
+.phoneSupplier .ppGoods #priceSaveBar .primary{background:#008550;border-radius:24px;padding:9px 14px;font-size:15px}
+.phoneSupplier .ppGoods #priceSaveBar small{font-size:12px}
+.phoneSupplier .ppBills #month{min-width:0;flex:1;font-size:16px;min-height:44px}
+.phoneSupplier .ppBills .billTotal{display:block;background:#007a50;color:white;border-radius:14px;margin:12px 0;padding:16px}
+.phoneSupplier .ppBills .billTotal strong{font-size:30px;line-height:1.55}
+.phoneSupplier .ppBills .billTotal small{color:white}
+.phoneSupplier .ppTotals,.phoneSupplier .ppReceipt{display:block;width:100%;background:white;text-align:left;padding:12px;border-radius:13px;margin-bottom:10px}
+.phoneSupplier .ppTotals .apart{padding:6px 0}
+.phoneSupplier .ppBills h2{margin:18px 0 10px;font-size:18px}
+.phoneSupplier .ppReceipt small{margin-top:6px}
+.phoneSupplier .ppAmount{border-top:1px solid #edf1ee;margin-top:10px;padding-top:9px;color:#007a50;font-size:16px;flex-wrap:wrap}
+.phoneSupplier .ppAmount small{margin:0}

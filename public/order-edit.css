@@ -1,0 +1,30 @@
+.oe-product{display:flex;align-items:center;gap:10px;min-width:0;overflow-wrap:anywhere}
+.quickLine{border-bottom:1px solid var(--line);padding:9px 0}
+.quickLine .itemrow:has(.foodTitle){padding:0;border:0}
+.quickLine .linePrice{margin-left:auto;white-space:nowrap}
+.quickActions{padding-left:48px;margin-top:4px}
+.quickActions>button{color:#b44431;font-size:13px;padding-right:14px}
+.quickActions .qty{gap:3px}
+.quickActions .qty button{display:grid;place-items:center;min-height:34px;width:36px;border-radius:12px;color:var(--g);background:#e8f5ee}
+.quickActions .qty button:last-child{background:#087853;color:white}
+.quickActions .qty strong{min-width:32px;text-align:center}
+.quickActions button:disabled{opacity:.4;cursor:default}
+#saveInfo{color:var(--g)}
+.box .merchantTabs{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;padding:4px 8px}
+.box .merchantTabs button{padding:7px 2px}
+@media(max-width:430px){.box .merchantTabs button{font-size:13px}}
+#gi-lines {margin:14px 0}
+.gi-line {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid var(--line);padding:12px 0}
+#gi-lines label {display:flex;gap:6px;align-items:center;margin:0}
+#gi-lines input[type=number] {width:67px;text-align:center;padding:4px}
+#gi-lines input[type=checkbox] {width:20px;min-height:20px;height:20px;accent-color:var(--g)}
+#gi-lines .gi-quality {grid-column:1/-1;justify-self:end;min-height:36px}
+#gi-lines:not(.quality) .gi-quality {display:none}
+
+.quickActions .qty .orderQty{width:62px;min-height:36px;font-size:16px;font-weight:600;border:1px solid #c8ded5;border-radius:9px;background:white}
+.orderLink{display:grid;gap:14px;width:100%;text-align:left}
+.myOrder{position:relative}
+.myOrder .repeatOrder{position:absolute;right:14px;top:50%;transform:translateY(-50%);padding:6px 11px;border-radius:22px;color:var(--g);border-color:#9ecab8;font-weight:600}
+.orderLink>.flex{padding-right:92px;overflow-wrap:anywhere}
+.dialogfoot:has([data-act=reorder]){flex-wrap:wrap;gap:7px;padding:12px}
+.dialogfoot:has([data-act=reorder]) button{padding-inline:10px;white-space:nowrap}

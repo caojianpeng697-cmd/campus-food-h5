@@ -1,0 +1,60 @@
+.phoneSchool .opsTop strong{text-align:center}
+.phoneSchool #content{padding:12px 12px 20px;overflow-wrap:anywhere}
+.phoneSchool .opsTop button{font-size:14px}
+.scPanel,.scQuick,.scGroup{display:block;width:100%;background:#fff;border-radius:13px;text-align:left;padding:14px;margin-bottom:11px}
+.phoneSchool .scSummary{background:#0d563f;color:white;padding:16px}
+.scSummary .apart{font-size:14px}
+.scSummary strong{display:block;font-size:29px;margin:2px 0 10px}
+.scSummary .metrics{grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #ffffff38;padding-top:10px}
+.scSummary button{font-size:14px}
+.scSummary button:hover,.scSummary button:active{color:#fcde89}
+.scSummary button+button{border-left:1px solid #ffffff38}
+.scSummary button b{display:block;font-size:21px}
+.scDeadline,.scGroup a,.scGroup button,.scQuick,.scQuick a,.scRow,.scRow label{display:flex;align-items:center;gap:7px}
+.scDeadline{background:#e5f4ec;color:#006344;width:100%;font-size:14px;border-radius:10px;padding:10px;margin-bottom:11px}
+.scDeadline svg:last-child,.scGroup svg:last-child{margin-left:auto}
+.scQuick{padding:15px 3px;gap:0}
+.scQuick a{flex:1;flex-direction:column;font-size:14px}
+.scQuick svg,.scGroup svg:first-child,.scTitle a,.scFoot>span{color:var(--g)}
+.scGroup{padding:0 14px}
+.scGroup a,.scGroup button{width:100%;gap:12px;min-height:58px;text-align:left}
+.scGroup span,.scTitle a,.scFoot>span{font-size:14px}
+.scGroup a+a,.scGroup button{border-top:1px solid var(--line)}
+.scTitle{margin:15px 2px 10px;font-size:18px}
+.phoneSchool .chart{padding-inline:44px 16px}
+.phoneOps .chart :is(.gridline span,.tick){white-space:nowrap;overflow-wrap:normal}
+.phoneOps .chart .gridline span{right:calc(100% + 7px);font-size:11px}
+@media(max-width:360px){.phoneOps .chart .tick{font-size:9px}}
+.phoneSchool .scCard:hover{color:inherit}
+.scPlace,.scWarning{display:block;margin-top:10px;font-weight:600}
+.scWarning{font-size:14px;color:#a1351f;background:#fdf0e9;padding:8px;border-radius:9px}
+.scFoot{padding-top:10px;margin-top:10px;border-top:1px solid var(--line)}
+.scFoot>b{color:#bf411e}
+.scFoot>span{background:#e4f5ec;border-radius:22px;padding:8px 15px}
+.scTools{margin:-12px -12px 12px;background:white;padding:8px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.scTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.scIssues{grid-template-columns:repeat(2,minmax(0,1fr))}
+.scTabs button{font-size:15px;background:#f4f6f5;border-radius:10px;min-height:40px}
+.scTabs .on{background:var(--g);color:white}
+.scTools .search{width:100%;border:0;background:#f4f6f5;border-radius:24px;min-height:42px}
+.scRow label,.scRow select{flex:1;min-width:0;font-size:14px}
+.scRow label{white-space:nowrap}
+.scRow input{width:100%}
+.scTools :is(input,select){min-width:0;font-size:14px;padding-inline:6px;min-height:40px}
+.scTools .search input{font-size:16px;background:none}
+.scTools .link{flex:none;font-size:14px}
+.phoneSchool #content>small{margin-bottom:9px}
+.phoneSchool school-price-history .tools{background:white;padding:12px;margin:-12px -12px 10px;border-radius:0;display:flex;flex-wrap:wrap;gap:10px;font-size:14px}
+.phoneSchool school-price-history .box{border:0;border-radius:13px}
+.phoneSchool school-price-history .ph-head{gap:6px}
+.phoneSchool school-price-history article{font-size:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.phoneSchool school-price-history .ph-price{grid-column:1/-1}
+.phoneSchool school-price-history article>b{text-align:left}
+.phoneSchool~#panel .dialogfoot button{border-radius:24px}
+@media(max-width:365px){
+ .scDeadline,.scQuick a,.scSummary button{font-size:12px}
+ .scDeadline{padding-inline:5px;gap:4px}
+ .scTools .search input,.scTools select,.scTools input{font-size:13px}
+ .scPanel{padding:11px}
+}
+.phoneSchool .scQuick a{font-size:clamp(12px,3.4vw,14px);white-space:nowrap}

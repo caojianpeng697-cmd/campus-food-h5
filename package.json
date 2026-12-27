@@ -1,0 +1,12 @@
+{
+  "name": "campus-food-h5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园食采 · 学校、商户、供货商、配送员四端联动演示",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/wechat.js"
+  }
+}

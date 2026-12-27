@@ -1,0 +1,28 @@
+.vpList{padding:0 18px}
+.vpRow{display:grid;grid-template-columns:minmax(0,1fr) 108px 130px 70px;gap:16px;align-items:center;padding:15px 8px;content-visibility:auto;contain-intrinsic-size:auto 80px}
+.vpRow+.vpRow{border-top:1px solid var(--line)}
+.vpRow.vpDirty{background:#f0faf5}
+.vpItem{display:flex;gap:12px;align-items:center;overflow-wrap:anywhere}
+.vpItem b{font-size:16px}.vpItem img{flex:none}
+.vpNow strong{font-size:18px}.vpNow small{margin:0}
+.vpEdit input{width:100%;background:#f8fbfa;font-size:16px}
+.vpEdit small{color:#096c50}.vpEdit small:empty{display:none}
+.vpToggle{justify-self:center}.vpToggle.link{color:#63746d}
+#priceSaveBar[hidden]{display:none}
+#priceSaveBar{z-index:2;bottom:10px}
+#priceSaveBar strong{font-size:16px}
+.vpFilter input{width:100%}
+@media(max-width:680px){
+.vpList{padding:0 10px}
+.vpFilter.tools{padding:10px;gap:7px}
+.vpFilter .search{flex-basis:100%}
+.vpFilter select{max-width:41%;flex:1}
+.vpRow{grid-template-columns:minmax(0,1fr) minmax(88px,1fr) auto;gap:9px;padding:12px 5px;contain-intrinsic-size:auto 126px}
+.vpItem{grid-column:1/-1}
+.vpItem b{font-size:15px}
+.vpNow{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
+.vpNow strong{font-size:16px}
+#priceSaveBar{padding:10px;gap:3px}
+#priceSaveBar .flex{gap:6px}
+#priceSaveBar .primary{padding:9px}
+}

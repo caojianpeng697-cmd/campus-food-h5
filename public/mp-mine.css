@@ -1,0 +1,30 @@
+.mpMine{padding:12px;color:#192b24;font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.mpMine img{width:20px;height:20px;flex:none}
+.mpMine .mmArrow{width:16px;height:16px;vertical-align:middle;margin-left:auto}
+.mpMine small{font-size:13px;color:#596861}
+.mpMine :is(.mmStatement,.mmMenu,.mmBill,.mmRecords,.mmEmpty){display:block;margin-bottom:10px;padding:14px;background:white;border-radius:12px}
+.mpMine .mmBetween{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.mpMine .mmAddress,.mpMine .mmMenu :is(a,button),.mpMine .mmReceipt{display:flex;align-items:center;text-align:left;gap:9px;width:100%;min-height:57px}
+.mpMine .mmAddress{padding:14px 4px 22px;font-size:18px}
+.mpMine .mmStatement{background:#deefe2;color:#104a33;padding:18px 15px}
+.mpMine .mmStatement strong,.mpMine .mmBill strong{display:block;font-size:33px;line-height:1.4;font-weight:700;margin:9px 0}
+.mpMine .mmStatement small{color:#355945}
+.mpMine .mmMenu{padding:2px 14px}
+.mpMine .mmMenu>:not(:first-child),.mpMine .mmReceipt{border-top:1px solid #e6ece8}
+.mpMine .mmStore{display:block;width:100%;font-size:13px;color:#596861;text-align:center;margin-top:10px;min-height:46px}
+.mpMine .mmStore b,.mpMine .mmReceipt em{color:#007746;font-size:13px;font-style:normal}
+.mpMine .mmBill{background:#006e44;color:#fff;font-size:15px}
+.mpMine .mmBill .mmBetween{margin:12px 0 18px}
+.mpMine .mmBill input{border-radius:24px;background:white;color:#183b2c;min-height:44px;font-size:16px;font-weight:600;max-width:65%}
+.mpMine .mmBill strong{font-size:39px;margin:2px 0 12px}
+.mpMine .mmBill small{color:#e1f8ed;padding:11px 0 2px;border-top:1px solid #ffffff47}
+.mpMine .mmRecords,.mpMine .mmEmpty b{font-size:18px}
+.mpMine .mmReceipt{padding:13px 0;font-size:15px}
+.mpMine .mmReceipt>span{flex:1;min-width:0}
+.mpMine .mmReceipt small:first-of-type{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mpMine .mmReceipt strong{color:#c5411f;font-size:18px;max-width:40%}
+.mpMine .mmEmpty{text-align:center;padding:35px 10px}
+.mpMine .mmEmpty img{display:block;width:44px;height:44px;margin:0 auto 10px}
+.mpMine .mmEmpty small{margin:7px 0 15px}
+.mpMine .mmEmpty a{display:inline-flex;align-items:center;justify-content:center;color:#007746;border:1px solid #008550;width:140px;min-height:46px;border-radius:24px}
+.mpMine :is(button,a):active{opacity:.75}

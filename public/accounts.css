@@ -1,0 +1,40 @@
+.amPage{color:#193328}
+.amTools,.amActions,.amTools label,.amTools button{display:flex;align-items:center;gap:8px}
+.amTools{flex-wrap:wrap;background:#fff;border-radius:14px;padding:14px}
+.amTools label{flex:1;min-width:170px;background:#f3f6f5;border-radius:24px;padding:0 12px;color:#52675c}
+.amTools input{border:0;background:none;padding:0;width:100%;min-width:0}
+.amTools select,.amTools input,.amTools button{min-height:44px;font-size:15px}
+.amTools button{border-radius:24px;justify-content:center}
+.amCount{font-size:14px;margin:14px 4px;color:#536b62}
+.amCard{display:grid;align-items:center;gap:12px;grid-template-columns:2fr 1fr 90px auto;padding:14px 18px;background:white;border-radius:13px;margin-bottom:10px;overflow-wrap:anywhere}
+.amCard b{font-size:16px}
+.amActions button{background:#e7f5ed;color:#006844;border-radius:22px;padding:0 15px;min-height:40px;font-size:14px}
+.amActions .amStop{color:#a34124;background:#fff1e9}
+.amForm label{display:block;margin:0 0 12px;font-weight:600}
+.amForm input,.amForm select{display:block;width:100%;max-width:100%;min-height:44px;margin-top:5px;font-size:16px;font-weight:400}
+.amForm p,.amForm small{margin:8px 0 14px;color:#50665d}
+.amForm [hidden],.amForm p:empty{display:none}
+.amForm #amError{color:#ad3f19}
+#amGenerated{font:18px monospace;color:#006844}
+@media(max-width:920px){
+.amTools{display:grid;grid-template-columns:1fr 1fr auto;padding:10px;gap:6px}
+.amTools label{grid-column:1/-1}
+.amTools select,.amTools button{padding-inline:6px;font-size:14px;min-width:0}
+.amTools button{gap:2px;padding-inline:10px}
+.amCard{grid-template-columns:minmax(0,1fr) auto;padding:14px;gap:10px 6px}
+.amCard>div:first-child{grid-column:1;grid-row:1}
+.amCard>div:nth-child(3){grid-column:2;grid-row:1;text-align:right}
+.amCard>div:nth-child(2){font-size:15px}
+.amActions{gap:5px}
+.amActions button{padding-inline:12px}
+}
+@media(max-width:370px){
+.amTools select,.amTools button{font-size:13px;padding-inline:3px}
+.amActions button{padding-inline:8px}
+.amTools button svg{display:none}
+}
+
+.amWx{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #e0eae3;padding:12px 0;overflow-wrap:anywhere}
+.amWx button{flex:none;background:#fff1e9;color:#a34124;padding:0 16px;border-radius:20px}
+.amWx small{margin:4px 0 0}
+@media(max-width:920px){.amActions{grid-column:1/-1;justify-content:flex-end}.amCard>div:nth-child(2){grid-column:1/-1}}

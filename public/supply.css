@@ -1,0 +1,43 @@
+.campusTag{display:inline-block;background:#e1f4ed;color:#065942;border:1px solid #b1ddca;font-size:13px;font-weight:600;border-radius:7px;padding:3px 8px;white-space:nowrap;vertical-align:middle}
+.campusTag.rail{color:#214d8b;background:#ebf3ff;border-color:#b8d4f9}
+.prepBar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:15px;margin-bottom:12px}
+.prepBar .flex,.prepOrder .flex{flex-wrap:wrap}
+.prepBar label{display:flex;align-items:center;gap:6px}
+.prepBar button:disabled{cursor:default;background:#ecf1ee;color:#53695c}
+.prepHint{color:#61736d;margin:15px 0}
+.prepBlock{padding:18px;margin-bottom:20px}
+.prepBlock h3{margin:19px 0 8px}
+.prepBlock h2 .campusTag{font-size:17px}
+.prepOrder{border-top:1px solid var(--line);padding:12px 0}
+.prepOrder .flex{justify-content:flex-end}
+.prepGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:12px}
+.prepItem{padding:13px;background:#f7faf9;border-radius:12px}
+.prepItem>.apart:first-child{margin-bottom:10px}
+.prepItem .flex{overflow-wrap:anywhere}
+.prepRight{text-align:right;white-space:nowrap}
+.prepLine{width:100%;border-top:1px solid var(--line);text-align:left}
+.prepLine span:last-child{text-align:right;color:var(--g)}
+.weighLine{display:grid;align-items:center;grid-template-columns:1fr 138px auto;gap:9px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dialogbody .weighLine label{display:flex;align-items:center;gap:5px;margin:0;justify-content:flex-end}
+.dialogbody .weighLine input{width:96px;padding:8px 4px;text-align:center;font-size:16px}
+.weighLine>b{text-align:right;min-width:64px}
+.dialogfoot:has([data-act=oneSlip]){flex-wrap:wrap;gap:7px;padding:12px}
+.dialogfoot:has([data-act=oneSlip]) button{padding-inline:10px;white-space:nowrap}
+@media(max-width:580px){
+.heading:has(#account){flex-wrap:wrap;gap:8px}
+.heading #account{max-width:100%}
+.prepBar,.prepBlock{padding:12px}
+.prepBar>.flex{width:100%;gap:7px}
+.prepBar label{flex:1;font-size:13px}
+.prepBar input,.prepBar select{font-size:13px;padding:6px;min-width:0}
+.prepBar button{font-size:13px;justify-content:center;flex:auto;padding:8px}
+.prepOrder{flex-wrap:wrap;gap:6px}
+.prepOrder .flex button{padding:7px 10px}
+.prepItem{padding:10px}
+.weighLine{grid-template-columns:1fr 108px auto;gap:6px}
+.dialogbody .weighLine input{width:78px}
+.driver-select select{max-width:100%}
+}
+
+.weighLine input::-webkit-inner-spin-button{appearance:none}
+@media(max-width:410px){.dialogfoot:has([data-act=oneSlip]) button{font-size:13px;padding-inline:8px}}

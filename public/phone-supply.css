@@ -1,0 +1,56 @@
+.psOrders,.psPrep{color:#1d3027;font-size:15px;line-height:1.45;--g:#008550;padding:0 12px 12px}
+.psTools{padding:6px 12px 0;margin-inline:-12px;background:white}
+.psTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.psTabs button{min-height:40px;background:#f4f6f5;border-radius:9px}
+.psTabs [aria-pressed=true]{background:var(--g);color:white;font-weight:600}
+.psTools .search{border:none;background:#f4f6f5;border-radius:22px;width:100%}
+.psTools #search{background:none;height:40px;min-width:0;outline:none}
+.psTools .search:focus-within{outline:2px solid var(--g)}
+.psTools #search::placeholder{font-size:14px}
+.psFilter{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.psFilter label{position:relative;display:flex;align-items:center;gap:6px;min-height:44px}
+.psFilter #date,.psFilter #date::-webkit-calendar-picker-indicator{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0}
+.psFilter select{border:0;padding:0;max-width:38%}
+.psCount,.psActions{font-size:14px;color:#596861}
+.psCount{min-height:46px}
+.psCard,.psEmpty,.psPrep .box{background:#fff;border:0;border-radius:12px;margin-bottom:10px;box-shadow:none}
+.psEmpty{display:grid;justify-items:center;padding-bottom:24px}
+.psOpen{display:block;width:100%;text-align:left;padding:13px 13px 0;overflow-wrap:anywhere}
+.psPlace,.psImages{display:flex;align-items:center;gap:7px;margin-top:10px}
+.psPlace b{font-size:17px}
+.psImages .thumb{width:min(19%,64px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:9px}
+.psLines{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:8px 0 10px;font-size:14px;color:#53675d}
+.psActions{margin:0 13px;border-top:1px solid #edf1ef;padding:10px 0}
+.psActions b{font-size:17px;color:#1d3027}
+.psActions button,.psPrep button:not(.link,.prepLine){border-radius:22px;justify-content:center;min-height:40px}
+.psActions button{min-width:84px;flex:none}
+.psPrep{padding-top:10px}
+.psPrep .prepBar{display:grid;grid-template-columns:100%;padding:12px}
+.psPrep .prepBar>.flex{justify-content:space-between;gap:6px}
+.psPrep .prepBar label{font-size:14px;white-space:nowrap}
+.psPrep .prepBar :is(input,select){max-width:100%;padding:4px;font-size:14px}
+.psPrep .prepBar .primary{flex-basis:100%;font-size:16px;min-height:44px}
+.psPrep .prepBar .btn{flex:1;font-size:14px;color:var(--g);background:#eaf6ef;border:0}
+.psPrep .prepHint{font-size:14px;margin:10px 2px}
+.psPrep .prepBlock{padding:12px}
+.psPrep .prepBlock h2,.psPrep .prepBlock h2 .campusTag{font-size:15px}
+.psPrep .prepBlock h3{margin:12px 0}
+.psPrep .prepOrder{font-size:15px;flex-wrap:wrap;overflow-wrap:anywhere}
+.psPrep .prepOrder .flex{margin-left:auto;gap:6px}
+.psPrep .prepOrder button{padding:6px 12px}
+.psPrep .prepLine{min-height:42px;font-size:14px}
+.psPrep .prepRight{font-size:14px}
+.psPrep .prepItem .thumb{width:45px;height:45px}
+.psPrep .prepItem .flex{gap:7px}
+.psPrep .prepItem .apart{gap:6px}
+.phoneSupplier ~ #panel .weighLine input{border-radius:10px;background:#f2f7f4;border-color:#d1e7da}
+.phoneSupplier ~ #panel .dialogfoot button{border-radius:22px;min-height:42px;justify-content:center;flex:auto}
+@media(max-width:365px){
+ .psPrep .prepBar label{flex-basis:100%;justify-content:space-between}
+ .psPrep .prepBar select{width:100%}
+ .psPrep .prepBlock .link,.psPrep .prepBlock h2 .campusTag{font-size:13px}
+ .psPrep .prepItem .thumb{display:none}
+ .psActions b{display:block}
+ .phoneSupplier ~ #panel .weighLine{grid-template-columns:1fr auto}
+ .phoneSupplier ~ #panel .weighLine>b{grid-column:2}
+}

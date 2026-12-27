@@ -1,0 +1,36 @@
+
+.loginScreen{display:grid;align-content:center;padding-block:24px;min-height:100dvh}
+.loginScreen .entryWrap{width:100%;max-width:820px}
+#signIn{flex:1;margin:auto;max-width:450px}
+#signIn h2{font-size:23px}
+#signIn label{display:block;margin-top:14px;font-weight:600}
+#signIn input{display:block;width:100%;margin-top:6px;padding:12px;font-size:16px;font-weight:400;border-radius:12px;background:#f7faf8}
+#signIn button{width:100%;border-radius:28px;justify-content:center;min-height:48px;font-size:17px}
+#signIn small{text-align:center;margin-top:12px}
+#loginError{min-height:26px;color:#ab3d1a}
+.phoneOps .opsTop [data-act=logout],.mpTop [data-act=logout]{font-size:14px;min-width:52px}
+.phoneSupplier .opsAccount{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block;height:auto}
+.phoneDelivery .pdIdentity>img{filter:brightness(0) invert(1)}
+.shopMobile .mc-store{padding:8px 0}
+@media(max-width:760px){
+ .loginScreen{padding:7vh 14px 24px;align-content:start}
+ .loginScreen .connectPhone{display:none}
+ .loginScreen .entryBody{padding:24px 20px 28px}
+ .loginScreen .orchard{aspect-ratio:2.75;background-position:center}
+ .loginScreen .orchard div{font-size:12px;gap:4px}
+ .loginScreen .orchard h1{font-size:clamp(26px,8vw,38px)}
+}
+
+.storeSwitch{margin-left:auto;flex:none;padding:0 10px;font-size:14px;font-weight:600;color:#00794d;background:#e7f6ec;border-radius:20px}
+.loginScreen .storeChoice{max-width:580px}
+.storeChoice .entryBody{display:grid;gap:12px}
+.storeChoice .storeOption{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:14px 16px;border-radius:14px;background:#f1f8f4;overflow-wrap:anywhere}
+.storeOption small{margin:0 0 5px;color:#007a50}
+.storeOption b{font-size:17px}
+.storeOption svg{color:#007a50}
+#leaveChoice{justify-content:center}
+
+#signIn #wxLogin{display:flex;align-items:center;justify-content:center;min-height:48px;background:#058746;color:white;font-size:17px;font-weight:600;border-radius:28px}
+#signIn #wxLogin+small{padding-bottom:14px;border-bottom:1px solid #dfeae4}
+#signIn .wxTip{font-size:14px;color:#446252;line-height:1.6}
+#signIn #wxCancel{color:#086b4a;font-size:15px;margin-top:6px}

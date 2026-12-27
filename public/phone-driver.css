@@ -1,0 +1,65 @@
+.pdPage{padding:12px;color:#152c23;background:#f4f6f5;font-size:16px;line-height:1.48;overflow-wrap:anywhere}
+.pdPage img{flex:none;display:block}
+.pdPage small{font-size:14px;color:#50635a;margin:0}
+.pdPage strong,.pdPage h3{font-weight:700;font-size:18px}
+.pdRow,.pdBetween{display:flex;align-items:center;gap:7px}
+.pdBetween{justify-content:space-between}
+.pdPanel,.pdPage .pdPanel.task{display:block;background:white;color:inherit;text-align:left;width:100%;padding:14px;border-radius:12px;margin:0 0 11px;box-shadow:none}
+.pdPage .pdPanel:active{opacity:.8}
+.pdPage .pdGreen,.pdGreen{color:#007a50;font-weight:600}
+.pdOrange{color:#9f4809}
+.pdPrimary,.pdSecondary{font-weight:600;padding:6px 16px;min-height:47px;color:white;background:#007a50;border-radius:25px;display:inline-flex;align-items:center;justify-content:center}
+.pdSecondary{background:#e4f5ec;color:#006344}
+.pdHeading{margin:7px 1px 11px}
+.pdPage .pdEmpty{text-align:center;padding:36px 12px}
+.pdEmpty img{margin:0 auto 12px}
+.pdEmpty small{margin-top:5px}
+.pdEmpty button{margin-top:15px}
+.pdDates{min-height:45px;gap:4px;margin:0 0 8px;font-size:15px}
+.pdDates button{height:44px;padding:0 6px;color:#50635a;min-width:48px}
+.pdDates button[aria-pressed=true]{color:#007a50;background:#e5f4eb;border-radius:10px;font-weight:700}
+.pdDates label{position:relative;font-weight:600;flex:1;gap:5px;height:44px;margin:0;color:inherit;font-size:inherit}
+.pdIdentity .driver-select,.pdIdentity select#driver,.pdDates #date,.pdCamera #photo{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0;padding:0;max-width:none}
+.pdDates #date::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;margin:0}
+.pdTasks{padding-bottom:81px}
+.pdIdentity{position:relative;color:white;background:#0c503a;padding:11px 13px;border-radius:12px}
+.pdIdentity strong{font-size:19px}
+.pdIdentity small{color:#d5f2e2;margin-top:2px}
+.pdIdentity>span{flex:none;background:white;color:#095839;font-size:14px;font-weight:600;border-radius:9px;padding:0 9px;min-height:41px;gap:3px}
+.pdSearch{height:46px;background:white;border-radius:11px;margin-top:8px;padding:0 11px}
+.pdSearch input#search{flex:1;min-width:0;border:none;background:none;height:43px;padding:0;box-shadow:none;font-size:16px}
+.pdTabs{background:white;padding:4px;border-radius:12px;gap:2px}
+.pdTabs button{flex:1;white-space:nowrap;height:42px;border-radius:9px;font-size:15px}
+.pdTabs button[aria-pressed=true]{background:#007a50;color:white;font-weight:600}
+.pdSummary{min-height:49px;padding:0 4px}
+.pdSummary button{min-height:45px;font-size:15px}
+.pdPage .pdStop{margin:9px 0 6px}
+.pdPage .pdItems{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pdPage .pdActions{border-top:1px solid #e0eae3;margin-top:10px;padding-top:9px}
+.pdActions :is(.pdPrimary,.pdSecondary){min-width:110px;min-height:43px;font-size:15px}
+.pdBatch{position:fixed;z-index:4;left:0;right:0;bottom:var(--dock);background:white;padding:9px 12px;border-top:1px solid #d9e5de;gap:8px}
+.pdBatch button{flex:1;padding:6px 3px;min-height:50px}
+.pdBatch button:disabled{background:#ecf0ee;color:#75837d;opacity:1;cursor:default}
+.pdPage .pdIntro{background:#def1e7;color:#124b31}
+.pdIntro small{margin-top:7px;color:#28553f}
+.pdStation{position:relative;display:flex;gap:8px;align-items:flex-start}
+.pdStation:not(:last-child):before{content:'';position:absolute;left:15px;top:19px;bottom:-19px;border-left:2px dashed #83b49e}
+.pdStation>b{position:relative;border-radius:50%;width:32px;height:32px;margin-top:12px;background:#007a50;color:white;display:grid;place-items:center}
+.pdStation .pdPanel{min-width:0;flex:1}
+.pdPair{display:block;width:100%;text-align:left;border-top:1px solid #e0eae3;margin-top:12px;padding-top:12px}
+.pdPair .pdRow,.pdPair .pdBetween{margin-top:4px}
+.pdPair .pdRow b{flex:none;font-size:14px}
+#panel:has(.pdDetail) .dialogbody{padding:0;background:#f4f6f5}
+#panel:has(.pdDetail) .dialogfoot button{min-height:46px;border-radius:24px;justify-content:center;flex:1}
+.pdDetail .pdStatus{color:white;background:#007a50;font-size:14px}
+.pdStatus strong{font-size:22px}
+.pdLine{padding-top:13px}
+.pdLine+.pdLine{border-top:1px solid #e0eae3;margin-top:11px}
+.pdLine img.thumb{width:53px;height:53px;border-radius:8px}
+.pdLine div:nth-child(2){min-width:0;flex:1}
+.pdMemo{background:#fff4db;color:#714310;padding:8px;border-radius:7px;margin-top:11px}
+.pdDetail #note{background:#f4f6f5;border-radius:8px;height:73px;width:100%;padding:10px;font-size:16px;margin:11px 0}
+.pdDetail .pdCamera{display:flex;justify-content:center;position:relative;border:1px dashed #81a596;border-radius:10px;color:#007a50;min-height:54px}
+.pdDetail img.proof{cursor:zoom-in}
+.pdDetail img.proof.pdFull{position:fixed;inset:0;z-index:20;background:#0d1b16;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;margin:0;cursor:zoom-out}
+@media(max-width:360px){.pdPage strong{font-size:17px}.pdPage small,.pdDates,.pdTabs button{font-size:13px}.pdBatch button{font-size:15px}}

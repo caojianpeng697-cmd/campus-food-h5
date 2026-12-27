@@ -1,0 +1,11 @@
+.favSlot{position:relative;min-width:0}
+.favSlot .marketItem{width:100%;height:100%}
+.favToggle,.favOnly{display:inline-flex;align-items:center;justify-content:center;color:#48615a}
+.favToggle{position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%}
+.favToggle svg{background:rgba(255,255,255,.94);border-radius:50%;width:32px;height:32px;padding:6px;box-shadow:0 1px 3px #183d3126}
+.favOnly{gap:5px;font-size:13px;white-space:nowrap}
+.favOnly svg{width:18px}
+.favOnly svg,.favToggle svg{fill:none}
+.favOnly[aria-pressed=true]{color:#056748;font-weight:600}
+.favToggle[aria-pressed=true] svg,.favOnly[aria-pressed=true] svg{fill:#ffbe32;color:#ae6203}
+@media(max-width:360px){.marketTools.tools{column-gap:6px}.favOnly{gap:3px}}

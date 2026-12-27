@@ -1,0 +1,81 @@
+::selection{background:#c1e8d3;color:#133a2c}
+:root{--muted:#536b62;--dock:calc(64px + env(safe-area-inset-bottom));accent-color:#087653;caret-color:#076744}
+.entry{min-height:100vh;padding:5vh 20px 24px;background:#f2f6f0}
+.entryWrap{max-width:910px;margin:auto}
+.orchard{background:#fbe9a9 url(/images/harvest.jpg) center 60%/cover;border-radius:23px 23px 0 0;aspect-ratio:3.7;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:0 6% 3%;color:#153d2d}
+.orchard div{display:flex;align-items:center;gap:8px;font-weight:600}
+.orchard h1{font-size:clamp(32px,5vw,58px);letter-spacing:0;line-height:1.4}
+.entryBody{display:flex;gap:7%;padding:32px 6% 38px;background:#fff;border-radius:0 0 23px 23px}
+.entryBody h2{font-size:19px;margin:0 0 10px}
+.roleLinks{flex:1}
+.roleLinks a{padding:15px 0;display:flex;align-items:center;gap:14px}
+.roleLinks a+a{border-top:1px solid #e6eee7}
+.roleLinks i{width:46px;height:46px;display:grid;place-items:center;color:#087051;background:#e5f5e9;border-radius:15px}
+.roleLinks a:nth-of-type(2) i{color:#96510a;background:#fff0d8}
+.roleLinks a:nth-of-type(3) i{color:#226187;background:#e4f0f8}
+.roleLinks a:nth-of-type(4) i{color:#515087;background:#f0edfc}
+.roleLinks a>svg{margin-left:auto;color:#617a70}
+.roleLinks b{font-size:17px}
+.roleLinks a:hover b{color:var(--g)}
+.connectPhone{padding-left:6%;border-left:1px solid var(--line);min-width:34%;text-align:center;align-content:center}
+.connectPhone h2{margin-bottom:0}
+.connectPhone .btn{margin:12px auto 0;color:#075b41;border-color:#bad9ca;justify-content:center;min-width:150px}
+.connectPhone select{margin-top:8px}
+#phoneQR svg{height:170px;width:170px;display:block;margin:8px auto 0}
+#lanLink{font-size:13px;word-break:break-all}
+.entryNote{text-align:center;color:#596c60;margin-top:20px;font-size:13px}
+.dock{display:none}
+@media(max-width:970px){
+ #root:not(.entry) main{padding-bottom:var(--dock)}
+ .dock{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;z-index:4;height:var(--dock);padding-bottom:env(safe-area-inset-bottom);border-top:1px solid #dfe9e4}
+ .dock>a,.dock>button{display:flex;flex:1;flex-direction:column;justify-content:center;align-items:center;gap:3px;position:relative;color:#52665f;font-size:12px}
+ .dock [aria-current]{color:#00734d;font-weight:700}
+ .dock [aria-current] svg{stroke-width:2.4}
+ #cartBadge{position:absolute;top:3px;left:calc(50% + 7px);background:#c74027;color:#fff;min-width:18px;border-radius:12px;padding:0 4px;text-align:center}
+ #cartBadge:empty{display:none}
+ #content .sticky{bottom:calc(var(--dock) + 6px);z-index:2}
+ #toast{bottom:calc(var(--dock) + 12px)}
+ #panel #toast{bottom:14%}
+ header{padding-top:env(safe-area-inset-top)}
+ .veil{z-index:5}
+ .controls{min-width:0;flex-wrap:wrap}
+ .heading{flex-wrap:wrap;gap:10px}
+ .heading h1{flex-shrink:0}
+ .heading .controls select{max-width:100%}
+ input[type=search],input[type=number],textarea,.tools input,.dialogbody input,.dialogbody textarea{font-size:16px}
+ .btn,.primary,.bare,.link,.tabs button,.marketTools label,.tools select{min-height:44px}
+ .dialogfoot{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+ .dialogbody{overflow-wrap:anywhere}
+ .dialogbody dd{min-width:0}
+ .dialoghead h2{overflow-wrap:anywhere}
+ .dialoghead .bare{min-width:42px}
+ .tools label,.tools input,.controls input{min-width:0}
+ .tools{max-width:100%}
+ .marketTools.tools select{max-width:calc(50% - 5px)}
+ .sticky.apart{flex-wrap:wrap;padding:10px 12px}
+ .sticky.apart b{font-size:17px}
+}
+@media(max-width:700px){
+ .entry{padding:calc(12px + env(safe-area-inset-top)) 12px 25px}
+ .entryBody{display:block;padding:22px 16px 12px}
+ .roleLinks a{gap:10px;padding:17px 0}
+ .roleLinks i{width:40px;height:40px;flex:none}
+ .roleLinks small{font-size:12px}
+ .orchard{aspect-ratio:2.55;background-position:60% center;padding:0 4% 6%}
+ .orchard div{font-size:11px;gap:3px}
+ .orchard svg{width:18px}
+ .connectPhone{border:0;border-top:1px solid var(--line);padding:15px 0 5px}
+ .entryNote{margin-top:14px}
+}
+@media(max-width:375px){
+ .heading h1{font-size:20px}
+ .controls select{font-size:13px}
+ .tools.solo{padding:10px}
+ .marketTools.tools{gap:6px}
+ .tools.solo select{padding-inline:6px}
+ .dialogbody{padding-inline:12px}
+ .dialogfoot{flex-wrap:wrap}
+ .marketPrice{font-size:16px}
+ .driver-select{max-width:100%}
+}
+@media print{.dock{display:none}}

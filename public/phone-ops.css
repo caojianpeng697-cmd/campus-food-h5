@@ -1,0 +1,43 @@
+.phoneOps{min-height:100dvh;padding-bottom:var(--dock);background:#f4f6f5;color:#152c23;font:16px/1.48 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;--g:#007a50}
+.opsTop{height:46px;background:white;display:flex;align-items:center;position:sticky;top:0;z-index:9}
+.opsTop>a,.opsTop button{display:grid;place-items:center;width:44px;height:44px;color:#45695a}
+.opsTop>a{transform:rotate(180deg)}
+.opsTop strong{font-size:18px;flex:1}
+.phoneDelivery .opsTop strong{text-align:center}
+.opsAccount{display:flex;gap:4px;align-items:center;position:relative;color:#007a50;max-width:42%;font-size:14px;height:100%}
+.opsAccount span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.opsAccount select{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+.phoneOps .opsLive{display:none}
+.phoneOps .opsLive.off{display:block;text-align:center;padding:6px}
+.opsHome{padding:12px}
+.opsHome :is(.prepBar,.opsShortcuts,.opsTodo,.opsBlank,.opsBill,details){background:white;border-radius:12px;padding:14px;margin:0 0 11px;width:100%}
+.opsTime,.opsChoose,.opsChoose label,.opsStats,.opsActions,.opsShortcuts,.opsShortcuts a,.opsHeading,.opsHeading a,.opsTodo strong,.opsBill{display:flex;align-items:center}
+.opsTime{gap:6px;background:#e4f5ec;color:#006344;padding:9px;border-radius:9px;font-size:14px;margin-bottom:10px}
+.opsHome .prepBar{display:block}
+.opsChoose{gap:8px;justify-content:space-between;font-size:14px}
+.opsChoose label{flex:1;min-width:0;gap:5px;white-space:nowrap}
+.opsChoose :is(input,select){background:#f4f6f5;border:0;min-width:0;font-size:14px;padding:7px;border-radius:9px;min-height:40px}
+.opsChoose input{flex:1;width:100%;max-width:165px}
+.opsStats{padding:13px 0 17px}
+.opsStats button{flex:1;font-size:14px;color:#50635a}
+.opsStats b{display:block;color:#152c23;font-size:26px;line-height:1.3}
+.opsStats button:first-child b{color:#b04e16}
+.opsStats button+button{border-left:1px solid #e0eae3}
+.opsActions{gap:8px}
+.opsActions button{height:46px;border-radius:25px;color:white;background:var(--g);font-weight:600;flex:1.45}
+.opsActions button+button{color:#006344;background:#e4f5ec;flex:1}
+.opsHome .opsShortcuts{padding:0;height:56px}
+.opsShortcuts a{gap:7px;flex:1;justify-content:center;font-weight:600}
+.opsShortcuts svg{color:var(--g)}
+.opsShortcuts a+a{border-left:1px solid #e0eae3}
+.opsHeading{justify-content:space-between;margin:14px 2px 10px;font-size:18px}
+.opsHeading a,.opsTodo strong{font-size:14px;color:var(--g)}
+.opsTodo{display:grid;grid-template-columns:1fr auto;gap:10px 6px;align-items:center;text-align:left;overflow-wrap:anywhere}
+.opsTodo strong,.opsTodo>b{justify-self:end}
+.opsTodo small{margin:0;font-size:14px}
+.opsBlank{display:grid;justify-items:center;gap:8px;color:#50635a;font-size:14px}
+.opsHome .opsBlank{padding:32px 10px}
+.opsBill b{margin-left:auto;margin-right:8px;color:var(--g)}
+.opsHome summary{font-weight:600;cursor:pointer}
+.opsHome .chart{padding-inline:32px 16px}
+@media(max-width:360px){.opsHome{font-size:14px}.opsTime,.opsChoose,.opsChoose :is(input,select){font-size:12px}.opsHome .prepBar{padding:10px}.opsChoose :is(input,select){padding:4px}.opsTodo small{font-size:12px}.opsShortcuts a{gap:4px}}
